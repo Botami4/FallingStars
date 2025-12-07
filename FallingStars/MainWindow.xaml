@@ -1,0 +1,16 @@
+﻿<Window x:Class="FallingStars.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FallingStars"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="900" Background="Black" WindowStartupLocation="CenterScreen">
+        
+    <StackPanel Orientation="Vertical" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="20">
+        <Canvas x:Name="GameArea"/>
+        <TextBlock x:Name="ScoreText" Text="Pont: 0" Foreground="White" FontSize="32" Margin="20" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <TextBlock x:Name="LifeText" Text="Élet: 3" Foreground="White" FontSize="32" Margin="0,10,0,0" HorizontalAlignment="Center" VerticalAlignment="Center"/> 
+    </StackPanel>
+    
+</Window>
